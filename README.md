@@ -1,7 +1,8 @@
 # Awesome Tree Generation [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of open source projects, libraries, and tools for **digital trees** 🌳 — from procedural generation to growth simulation and scientific modeling.  
-This collection spans from simple educational demos to production-ready systems.
+A curated list of open source projects, libraries, and tools for **digital trees** 🌳 — from procedural generation to growth simulation and scientific modeling. This collection spans from simple educational demos to production-ready systems.
+
+![Digital forest](./digital-forest.jpg)
 
 ## Contents
 
