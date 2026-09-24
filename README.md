@@ -2,6 +2,10 @@
 
 A curated list of open source projects, libraries, and tools for **digital trees** 🌳 — from procedural generation to growth simulation and scientific modeling. This collection spans from simple educational demos to production-ready systems.
 
+## Local source backup
+
+The latest local source snapshot is preserved in [`backup/local-2026-09-24`](https://github.com/tommaso-r/awesome-trees-generation/tree/backup/local-2026-09-24). The setup and feature descriptions below refer to that snapshot where it differs from the default branch. Original local branches are preserved under `backup/local-2026-09-24-branches/`; additional worktree snapshots use the `backup/local-2026-09-24-worktrees/` prefix when present. Dependencies, generated output, local tool state and credentials are not part of the backup.
+
 ![Digital forest](./digital-forest.jpg)
 
 ## Contents
