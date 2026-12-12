@@ -39,11 +39,15 @@ If you think a new category is needed, open an issue first to discuss it.
 Each entry must include:
 
 - **Name** of the project.  
-- **Link** to the repository or official page.  
+- **One link** to the repository or official page. Do not list the same project twice.  
 - **One-sentence description**, clear and concise.  
+- A **platform or language tag** at the end, in italics, such as *(Blender, Python)* or *(C++)*.  
 
-Projects should be open source, relevant, and usable with at least minimal documentation.  
-Historical or discontinued projects are welcome if they represent notable milestones.  
+Place the entry in the section that matches what the project is.  
+
+Projects should be open source or source-available, relevant, and usable, with a README and at least minimal documentation.  
+An entry does not need an explicit open-source license. Many relevant projects publish their source without one. State the license when it is known, and do not describe a project as open source when its repository has no license.  
+Historical or discontinued projects are welcome when they are notable milestones. Mark them *(archived)* or *(unmaintained)* instead of removing them.  
 
 ---
 
